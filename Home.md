@@ -5,7 +5,8 @@
 ![](https://github.com/burneojose2608/Taller0001/blob/main/imagen1.jpeg?raw=true)
 ### Segundo te aparece ese recuadro de java y le das a next
 ![](https://github.com/burneojose2608/Taller0001/blob/main/imagen2.jpeg?raw=true)
-
+### Tercero te aparece donde se va guardar java si es que deseas cambiar el destino de donde se va a guardar lo puedes hacer
+![](https://github.com/burneojose2608/Taller0001/blob/main/imagen3.jpeg?raw=true)
 ### Instalación de NetBeans
 ## Instalación de Lenguaje  Python
 ###  Instalación de Python
