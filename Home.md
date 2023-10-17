@@ -21,3 +21,15 @@
 ### Si es que deseas  verificar aquí esta abres el Python y pones  la primero línea de comando 
 ![](https://github.com/burneojose2608/Taller0001/blob/main/p%20image%204.jpeg?raw=true)
 ###  Instalación de Sublime Text
+### Primero buscamos un navegador descargar sublime tex para su ordenador en este caso Windows  nos aparece el siguiente página y de la damos clik al siguiente enlace para que nos lleve la zona de descarga
+![](https://github.com/burneojose2608/Taller0001/blob/main/s%20imagen1.jpeg?raw=true)
+### Como segundo  nos lleva a esta pagina donde le damos donde dice descarga para Windows y se empieza a descargar 
+![](https://github.com/burneojose2608/Taller0001/blob/main/s%20imagen%202.jpeg?raw=true)
+### Como tercero nos amuestra donde se va a realizar la descarga si es que usted desea puede cambiarle es ya cuestion suya donde quiere que se descargue por  mi parte le voy a dejar ahí mismo  
+![](https://github.com/burneojose2608/Taller0001/blob/main/s%20imagen%203.jpeg?raw=true)
+### Como cuarto le damos chek a eso que nos pide que le demos para que se pueda ya descargar el programa dentro de nuestro ordenador y le damos a instalar
+![](https://github.com/burneojose2608/Taller0001/blob/main/s%20imagen%204.jpeg?raw=true)
+### Y como ultimo ya se realiza la descarga y  puedes abrirlo en tu computador
+![](https://github.com/burneojose2608/Taller0001/blob/main/s%20image%205.jpeg?raw=true)
+
+
