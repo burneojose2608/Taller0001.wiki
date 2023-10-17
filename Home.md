@@ -10,6 +10,16 @@
 ### Y al final ya solo se descarga y puedes buscarlo en tu computadora
 ![](https://github.com/burneojose2608/Taller0001/blob/main/imagen4.jpeg?raw=true)
 ### Instalación de NetBeans
+### Primero buscamos un navegador descargar netbeans para su ordenador en este caso Windows  nos aparece el siguiente página y de la damos clik al siguiente enlace para que nos lleve la zona de descarga
+![](https://github.com/burneojose2608/Taller0001/blob/main/b%20imagen%201.jpeg?raw=true)
+### Como segundo  ya empieza a descargarse
+![](https://github.com/burneojose2608/Taller0001/blob/main/b%20imagen%205.jpeg?raw=true)
+ ### Como tercero nos amuestra esa pagina donde tenemos que darle a next para continuar con la descarga
+![](https://github.com/burneojose2608/Taller0001/blob/main/b%20imagen%203.jpeg?raw=true)
+### Como cuarta nos aparece esto y tenemos que tener instalado el java  para que pueda descargarse este programa
+![](https://github.com/burneojose2608/Taller0001/blob/main/b%20imagen%204%20(2).jpeg?raw=true)
+### Y como ultimo ya se descarga todo el programa y lo podemos abrir en nuestro computador
+![](https://github.com/burneojose2608/Taller0001/blob/main/b%20imagen%202.jpeg?raw=true)
 ## Instalación de Lenguaje  Python
 ###  Instalación de Python
 ### Primero buscamos en el navegador Python y le damos clic al primer enlace y nos lleva a esta página donde le damos donde dice descargas donde nos aparece lo siguiente como se muestra en la siguiente imagen 
