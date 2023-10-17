@@ -1,7 +1,7 @@
 # Instalación de JAVA Y Python
 ## Instalación de Lenguaje Java
  ### Instalación de Java
-![](C:\Users\Jorge Burneo\Desktop\programacion\imagen1.jpeg)
+![](https://github.com/burneojose2608/Taller0001/blob/main/imagen1.jpeg?raw=true)
 
 
 ### Instalación de NetBeans
