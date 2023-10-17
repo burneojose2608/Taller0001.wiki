@@ -1,7 +1,7 @@
 # Instalación de JAVA Y Python
 ## Instalación de Lenguaje Java
  ### Instalación de Java
-### primero se abre un navegador y se busca descargar java una ves hecho eso se pone  el dispositivo en el se vaya a instalar sea Windows Linux o mac dependiendo de su dispositivo en casa de que sea Windows  se descarga el segundo enlace que sale en pantalla
+![](C:\Users\Jorge Burneo\Desktop\programacion\imagen1.jpeg)
 
 
 ### Instalación de NetBeans
